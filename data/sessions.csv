@@ -1,0 +1,11 @@
+id,user_id,start_time,device
+ses_01,usr_01,2026-11-19T08:15:00Z,Mobile
+ses_02,usr_02,2026-11-20T08:15:00Z,Desktop
+ses_03,usr_03,2026-11-21T08:15:00Z,SmartTV
+ses_04,usr_04,2026-11-22T08:15:00Z,Mobile
+ses_05,usr_05,2026-11-23T08:15:00Z,Desktop
+ses_06,usr_06,2026-11-24T08:15:00Z,SmartTV
+ses_07,usr_07,2026-11-25T08:15:00Z,Mobile
+ses_08,usr_08,2026-11-26T08:15:00Z,Desktop
+ses_09,usr_09,2026-11-27T08:15:00Z,SmartTV
+ses_10,usr_10,2026-11-28T08:15:00Z,Mobile

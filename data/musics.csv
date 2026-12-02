@@ -1,0 +1,19 @@
+id,title,duration_ms,popularity,artist_id,album_id,track_number,genre
+mus_01,Tempo Perdido,302000,88,art_01,alb_01,3,Rock Nacional
+mus_02,Flor de Lis,230000,86,art_02,alb_17,1,MPB
+mus_03,Yellow,269000,92,art_03,alb_03,5,Pop Rock
+mus_04,Hear Me Now,217000,91,art_04,alb_04,2,Eletrônica
+mus_05,Trevo,210000,85,art_05,alb_05,4,MPB
+mus_06,Zóio de Lula,256000,89,art_06,alb_06,7,Rock Nacional
+mus_07,Infiel,221000,95,art_07,alb_07,2,Sertanejo
+mus_08,Camarote,205000,90,art_08,alb_08,1,Forró
+mus_09,Radioactive,186000,93,art_09,alb_09,1,Pop Internacional
+mus_10,Do I Wanna Know?,272000,94,art_10,alb_10,1,Indie Rock
+mus_11,Levanta e Anda,198000,84,art_11,alb_11,3,Hip Hop / Rap
+mus_12,Pode Chorar,215000,91,art_12,alb_12,2,Sertanejo
+mus_13,Tá Vendo Aquela Lua,240000,83,art_13,alb_13,5,Samba / Pagode
+mus_14,Garota Nacional,250000,87,art_14,alb_14,1,Pop Rock
+mus_15,Livro,245000,82,art_15,alb_15,3,MPB
+mus_16,Pais e Filhos,310000,90,art_01,alb_16,2,Rock Nacional
+mus_17,Samurai,287000,85,art_02,alb_17,4,MPB
+mus_18,Sozinho,186000,87,art_15,alb_18,6,MPB
